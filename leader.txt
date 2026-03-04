@@ -1,0 +1,5 @@
+Lava,470
+cheese,140
+Devin,40
+d,40
+Crazy,30
